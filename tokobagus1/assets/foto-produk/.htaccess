@@ -1,0 +1,5 @@
+# Larang eksekusi skrip di folder foto produk
+<FilesMatch "\.(php|phtml|phar|php3|php4|php5|php7|phps|cgi|pl)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

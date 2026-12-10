@@ -1,0 +1,8 @@
+# Larang eksekusi skrip di folder cache thumbnail, KECUALI img-cache.php
+<FilesMatch "\.(php|phtml|phar|php3|php4|php5|php7|phps|cgi|pl)$">
+  Require all denied
+</FilesMatch>
+<Files "img-cache.php">
+  Require all granted
+</Files>
+Options -Indexes

@@ -1,0 +1,22 @@
+:root{--m:#7b1a1a}body{background:#f6f3f3}.bar{background:var(--m)}
+.btn-m{background:var(--m);color:#fff}.btn-m:hover{background:#5e1212;color:#fff}.text-m{color:var(--m)}
+.authbg{background:#d1e5dc;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.authcard{background:#fff;border-radius:22px;padding:36px;width:100%;max-width:535px;box-shadow:0 8px 24px #0001}
+.pcard img{aspect-ratio:1;object-fit:cover;border-radius:8px 8px 0 0}.pcard{border:0;box-shadow:0 1px 4px #0002}
+@media print{.bar,.noprint{display:none}}
+
+/* Placeholder saat foto upload hilang di disk (mencegah ikon gambar rusak/404) */
+.foto-missing{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:78px;height:78px;border-radius:10px;border:1px dashed #d7dee8;background:#f7f9fb;color:#98a2b3;font-size:9.5px;line-height:1.2;text-align:center;padding:0 4px;vertical-align:top}
+.foto-missing i{font-size:17px}
+
+/* Login Toko Bagus */
+.authbg{background:#d1e5dc;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.authcard-compact{max-width:440px!important;padding:26px!important;border-radius:18px!important}
+.auth-logo{width:46px;height:46px;border-radius:50%;background:var(--m);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;font-size:22px}
+.login-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#f1eeee;padding:5px;border-radius:10px}
+.login-switch-item{display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 5px;border-radius:8px;text-decoration:none;color:#666;font-size:13px;font-weight:600}
+.login-switch-item.active{background:#fff;color:var(--m);box-shadow:0 1px 4px #0001}
+.authcard-compact .input-group-text,.authcard-compact .form-control,.authcard-compact textarea{border-color:#ddd}
+.authcard-compact .form-control:focus,.authcard-compact textarea:focus{border-color:var(--m);box-shadow:0 0 0 .15rem #7b1a1a22}
+.auth-eye{cursor:pointer;background:#fff!important}
+@media(max-width:480px){.authcard-compact{padding:22px!important}.login-switch-item{font-size:12px}}

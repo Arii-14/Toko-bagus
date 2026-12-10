@@ -1,0 +1,24 @@
+# Folder foto upload: hanya gambar, skrip tidak boleh dijalankan
+# Ditulis kompatibel Apache 2.2 & 2.4 agar tidak memicu 500 di hosting
+# (InfinityFree/iFastNet) yang bisa membuat foto tampak "not found".
+<IfModule mod_authz_core.c>
+  <FilesMatch "\.(php|phtml|phar|php[0-9])$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  <FilesMatch "\.(php|phtml|phar|php[0-9])$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>
+
+# Pastikan folder ini tidak menampilkan daftar file
+Options -Indexes
+
+# Cache gambar upload agar tidak diunduh ulang terus-menerus
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|webp|gif)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
